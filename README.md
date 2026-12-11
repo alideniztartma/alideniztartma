@@ -7,42 +7,116 @@
 
 <br>
 
-16-year-old 10th-grade student. I contribute to **NASA F´Prime**, **Google Gemini**, **React** and **MDN**, and build open-source apps. Into Linux, communities, and turning small ideas into working tools.
+<p align="center">
+  <b>16-year-old builder from Hatay, Türkiye 🇹🇷</b><br>
+  I ship PRs to <b>NASA</b>, <b>Google</b>, <b>React</b> and <b>MDN</b> — and build open-source apps in between.<br>
+  <sub>Linux · communities · turning small ideas into working tools</sub>
+</p>
 
-<sub>🇹🇷 16 yaşında, 10. sınıf öğrencisiyim. Açık kaynak projelere katkı veriyor, uygulamalar geliştiriyorum.</sub>
-
-<br>
-
-## `/ 01` contributions
-
-**NASA F´Prime** — JPL's flight software framework, also flown on Mars' Ingenuity helicopter. <code>5 PRs merged</code>
-
-- Configurable queue memory allocation ID · [#6476](https://github.com/nasa/fprime/pull/6476)
-- Python 3.10 compatibility in fprime-gds · [#294](https://github.com/nasa/fprime-gds/pull/294)
-- Build badges on the [supported platforms page](https://fprime.jpl.nasa.gov/devel/docs/user-manual/framework/supported-platforms/) · [#5045](https://github.com/nasa/fprime/pull/5045)
-- Port guide typo fixes · [#5020](https://github.com/nasa/fprime/pull/5020)
-- Introduction doc fixes · [#4924](https://github.com/nasa/fprime/pull/4924)
-
-**Elsewhere**
-
-- Google Gemini Cookbook — 7 typo & capitalization fixes · [#1612](https://github.com/google-gemini/cookbook/pull/1612)
-- MDN — RTT glossary fixes · [#43655](https://github.com/mdn/content/pull/43655)
-- React — `DESIGN_GOALS` docs · [#36170](https://github.com/react/react/pull/36170)
-- Awesome Python — SQLite spelling · [#3014](https://github.com/vinta/awesome-python/pull/3014)
-- Kana Dojo — Japanese etiquette tip · [#11373](https://github.com/lingdojo/kana-dojo/pull/11373)
+<p align="center">
+  <a href="https://alideniz.me"><img src="https://img.shields.io/badge/alideniz.me-71e4dc?style=flat-square&labelColor=10151c&logo=googlechrome&logoColor=10151c"></a>
+  <a href="mailto:tartma@alideniz.me"><img src="https://img.shields.io/badge/tartma@alideniz.me-ffcf8b?style=flat-square&logo=maildotru&logoColor=10151c"></a>
+  <a href="https://mastodon.social/@aliden7z"><img src="https://img.shields.io/badge/@aliden7z-b49aff?style=flat-square&logo=mastodon&logoColor=10151c"></a>
+</p>
 
 <br>
 
-## `/ 02` projects
-
-- [**#BilimKıvılcımı**](https://github.com/alideniztartma/bilimkivilcimi) — free science & coding site for kids in Hatay
-- [**ADTMusic**](https://github.com/alideniztartma/adt-music) — ad-free, account-free YouTube Music client · Android, Windows, Linux
-- [**GitCanvas**](https://github.com/alideniztartma/GitCanvas) — social art platform where every pixel is a PR
-- [**Vessel Journal**](https://github.com/alideniztartma/vessel-journal) — minimalist cross-platform journal
-- [**Antioch Rising**](https://github.com/alideniztartma/antiochrising-10947-website) — website of FRC team #10947
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/head-contrib-light.svg">
+  <img alt="/ 01 Contributions." src="assets/head-contrib-dark.svg" width="100%">
+</picture>
 
 <br>
 
-## `/ 03` contact
+<a href="https://github.com/search?q=author%3Aalideniztartma+org%3Anasa+is%3Apr&type=pullrequests">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/nasa-light.svg">
+  <img alt="NASA F´Prime — 5 merged PRs" src="assets/nasa-dark.svg" width="100%">
+</picture>
+</a>
 
-[alideniz.me](https://alideniz.me) · [tartma@alideniz.me](mailto:tartma@alideniz.me) · [@aliden7z on Mastodon](https://mastodon.social/@aliden7z)
+<br>
+
+<table>
+  <tr>
+    <td><img src="https://github.com/google-gemini.png?size=64" width="22" height="22" align="center">&nbsp; <b>Google · Gemini Cookbook</b> 🆕</td>
+    <td>Fixed 7 typos & capitalization errors across 4 files</td>
+    <td align="right"><a href="https://github.com/google-gemini/cookbook/pull/1612"><code>#1612</code></a></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/mdn.png?size=64" width="22" height="22" align="center">&nbsp; <b>Mozilla · MDN</b> </td>
+    <td>Fixed errors in the RTT glossary entry</td>
+    <td align="right"><a href="https://github.com/mdn/content/pull/43655"><code>#43655</code></a></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/facebook.png?size=64" width="22" height="22" align="center">&nbsp; <b>Meta · React</b> </td>
+    <td>Improved the <code>DESIGN_GOALS</code> docs</td>
+    <td align="right"><a href="https://github.com/react/react/pull/36170"><code>#36170</code></a></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/vinta.png?size=64" width="22" height="22" align="center">&nbsp; <b>Awesome Python</b> </td>
+    <td>Fixed SQLite casing in Database Drivers</td>
+    <td align="right"><a href="https://github.com/vinta/awesome-python/pull/3014"><code>#3014</code></a></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/lingdojo.png?size=64" width="22" height="22" align="center">&nbsp; <b>Kana Dojo</b> </td>
+    <td>Added a Japanese cultural etiquette tip</td>
+    <td align="right"><a href="https://github.com/lingdojo/kana-dojo/pull/11373"><code>#11373</code></a></td>
+  </tr>
+</table>
+
+<p align="right"><sub>live contribution grid → <a href="https://alideniz.me/#contributions">alideniz.me</a></sub></p>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/head-projects-light.svg">
+  <img alt="/ 02 Projects." src="assets/head-projects-dark.svg" width="100%">
+</picture>
+
+<br>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔬 <a href="https://github.com/alideniztartma/bilimkivilcimi">#BilimKıvılcımı</a></h3>
+      Free science & coding site for kids in Hatay — 3D lab, coding lessons, teacher plans.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎧 <a href="https://github.com/alideniztartma/adt-music">ADTMusic</a></h3>
+      Ad-free, account-free YouTube Music client for Android, Windows & Linux.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎨 <a href="https://github.com/alideniztartma/GitCanvas">GitCanvas</a></h3>
+      A social art platform where every pixel is a pull request.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📓 <a href="https://github.com/alideniztartma/vessel-journal">Vessel Journal</a></h3>
+      A minimalist, cross-platform journaling app.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🤖 <a href="https://github.com/alideniztartma/antiochrising-10947-website">Antioch Rising</a></h3>
+      Bilingual website of FIRST Robotics team #10947 from Hatay.
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/head-contact-light.svg">
+  <img alt="/ 03 Say hi." src="assets/head-contact-dark.svg" width="100%">
+</picture>
+
+<br>
+
+<p align="center">
+  Got a project, a contribution idea, or just want to say hi?<br>
+  <b><a href="mailto:tartma@alideniz.me">tartma@alideniz.me</a></b> · <a href="https://alideniz.me">alideniz.me</a> · <a href="https://mastodon.social/@aliden7z">Mastodon</a>
+</p>
+
+<p align="center"><sub><code>/</code> open source, in motion.</sub></p>
