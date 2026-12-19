@@ -32,7 +32,7 @@
   <tr>
     <td><img src="https://github.com/nasa.png?size=64" width="22" height="22" align="center">&nbsp; <b>NASA · F´Prime</b> </td>
     <td>5 merged PRs: queue allocation ID in <code>QueuedComponentBase</code>, GDS Python 3.10 fix, docs</td>
-    <td align="right"><a href="https://github.com/search?q=author%3Aalideniztartma+org%3Anasa+is%3Apr+is%3Amerged&type=pullrequests"><code>×5</code></a></td>
+    <td align="right"><a href="https://github.com/nasa/fprime/pull/6476"><code>#6476</code></a> <a href="https://github.com/nasa/fprime/pull/5045"><code>#5045</code></a> <a href="https://github.com/nasa/fprime/pull/5020"><code>#5020</code></a> <a href="https://github.com/nasa/fprime-gds/pull/294"><code>#294</code></a> <a href="https://github.com/nasa/fprime/pull/4924"><code>#4924</code></a></td>
   </tr>
   <tr>
     <td><img src="https://github.com/google-gemini.png?size=64" width="22" height="22" align="center">&nbsp; <b>Google · Gemini Cookbook</b> 🆕</td>
