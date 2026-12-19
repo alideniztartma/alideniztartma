@@ -28,16 +28,12 @@
 
 <br>
 
-<a href="https://github.com/search?q=author%3Aalideniztartma+org%3Anasa+is%3Apr&type=pullrequests">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/nasa-light.svg">
-  <img alt="NASA F´Prime — 5 merged PRs" src="assets/nasa-dark.svg" width="100%">
-</picture>
-</a>
-
-<br>
-
 <table>
+  <tr>
+    <td><img src="https://github.com/nasa.png?size=64" width="22" height="22" align="center">&nbsp; <b>NASA · F´Prime</b> </td>
+    <td>5 merged PRs: queue allocation ID in <code>QueuedComponentBase</code>, GDS Python 3.10 fix, docs</td>
+    <td align="right"><a href="https://github.com/search?q=author%3Aalideniztartma+org%3Anasa+is%3Apr+is%3Amerged&type=pullrequests"><code>×5</code></a></td>
+  </tr>
   <tr>
     <td><img src="https://github.com/google-gemini.png?size=64" width="22" height="22" align="center">&nbsp; <b>Google · Gemini Cookbook</b> 🆕</td>
     <td>Fixed 7 typos & capitalization errors across 4 files</td>
