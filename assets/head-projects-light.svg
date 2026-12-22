@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Projects">
-<text x="4" y="34" font-family="'DM Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" letter-spacing="1.5" fill="#008d8a">/ 02</text>
-<text x="0" y="108" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="72" font-weight="800" letter-spacing="-3.5" fill="#122027">Projects<tspan fill="#008d8a">.</tspan></text>
-<text x="1196" y="108" text-anchor="end" font-family="'DM Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#52636a">curiosity → shareable tools</text>
-<line x1="0" y1="140" x2="1200" y2="140" stroke="#d3dedd" stroke-width="1.5"/>
-</svg>
